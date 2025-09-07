@@ -1,0 +1,65 @@
+/* Center everything */
+body {
+  text-align: center;
+  background-color: #011F3F;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Game title */
+h1 {
+  font-size: 3rem;
+  color: white;
+  margin: 40px 0;
+}
+
+/* Container for buttons */
+.container {
+  display: grid;
+  grid-template-columns: repeat(2, 200px);
+  grid-template-rows: repeat(2, 200px);
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Button styles */
+.btn {
+  height: 200px;
+  width: 200px;
+  border: 10px solid black;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* Button colors */
+.green {
+  background-color: green;
+}
+
+.red {
+  background-color: red;
+}
+
+.yellow {
+  background-color: yellow;
+}
+
+.blue {
+  background-color: blue;
+}
+
+/* Flash animation when showing sequence */
+.flash {
+  opacity: 0.5;
+}
+
+/* Animation when button is pressed */
+.pressed {
+  box-shadow: 0 0 20px white;
+  opacity: 0.7;
+}
+
+/* Game over screen */
+.game-over {
+  background-color: red;
+}
